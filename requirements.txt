@@ -1,0 +1,12 @@
+streamlit
+opencv-python-headless
+face_recognition
+numpy
+pandas
+plotly
+pyrebase4
+firebase-admin
+streamlit-webrtc
+twilio
+scipy
+scikit-learn

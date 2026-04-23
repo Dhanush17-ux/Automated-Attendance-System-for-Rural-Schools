@@ -1,0 +1,18 @@
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local SQLite Database (Keep your biometric/attendance logs private!)
+*.db
+*.sqlite3
+
+# Environment variables (just in case)
+.env
